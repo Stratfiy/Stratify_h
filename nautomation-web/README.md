@@ -1,14 +1,13 @@
 # nautomation-web
 
-The site for **nautomationlabs.com**. Since 19 November 2026 it is the nA labs robotics site: plain static HTML in `public/`, copied to `dist/` by the Astro build. The earlier AI-agents site (Astro pages, blog, waitlist) was removed in that change and is in git history before it.
+The site for **nautomationlabs.com**. Since 21 December 2026 it is one page naming the registered company behind OrderShed, plus a privacy notice: plain static HTML in `public/`, copied to `dist/` by the Astro build. Careers live on ordershed.com/careers.
 
-- `public/*.html`, `public/site.css`, `public/fonts/`: the pages, shared styles and self-hosted Barlow type.
-- `public/contact.html`: enquiry form. It posts to FormSubmit (formsubmit.co), which forwards to office@nautomationlabs.com. The first submission from the live site triggers a one-time activation email to that address.
-- `public/_redirects` and `vercel.json`: redirects from the previous routes.
+The nA labs robotics site it replaced is saved on the branch `archive/robotics-site`.
+
+- `public/*.html`, `public/site.css`, `public/fonts/`: pages, styles and self-hosted Barlow type.
+- `vercel.json` and `public/_redirects`: temporary redirects from old routes.
 - `scripts/og.mjs`: social preview image per page, generated at build.
-- `src/components`, `src/layouts`, `workers/`: left from the previous site and not used by the current pages.
-
-Robot images are AI-generated concept renders and are labelled as such on the pages.
+- `src/components`, `src/layouts`, `workers/`: left from an earlier site and not used.
 
 ---
 

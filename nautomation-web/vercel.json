@@ -3,84 +3,119 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/robots",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/software",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/jobs",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/roadmap",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/what-we-do",
-      "destination": "/jobs",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/procurement",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/decibyl",
-      "destination": "/about",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/how-it-works",
-      "destination": "/software",
-      "permanent": true
-    },
-    {
-      "source": "/security",
-      "destination": "/privacy",
-      "permanent": true
-    },
-    {
-      "source": "/careers",
-      "destination": "/about#join",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/waitlist",
-      "destination": "/contact",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/blog",
       "destination": "/",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/blog/:path*",
       "destination": "/",
-      "permanent": true
+      "permanent": false
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/projects",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/projects/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/industries",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/industries/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lab",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/careers",
+      "destination": "https://www.ordershed.com/careers/",
+      "permanent": false
+    },
+    {
+      "source": "/security",
+      "destination": "/privacy",
+      "permanent": false
     },
     {
       "source": "/legal/privacy",
       "destination": "/privacy",
-      "permanent": true
+      "permanent": false
     },
     {
       "source": "/legal/terms",
       "destination": "/privacy",
-      "permanent": true
-    },
-    {
-      "source": "/services",
-      "destination": "/jobs",
-      "permanent": true
-    },
-    {
-      "source": "/projects",
-      "destination": "/jobs",
-      "permanent": true
-    },
-    {
-      "source": "/projects/:path*",
-      "destination": "/jobs",
-      "permanent": true
-    },
-    {
-      "source": "/industries",
-      "destination": "/jobs",
-      "permanent": true
-    },
-    {
-      "source": "/industries/:path*",
-      "destination": "/jobs",
-      "permanent": true
+      "permanent": false
     }
   ]
 }

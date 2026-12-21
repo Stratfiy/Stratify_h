@@ -6,13 +6,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 
 const pages = {
-  home: ['Robots that machine shops can teach themselves.', 'nA labs, the robotics arm of NAutomation Labs.'],
-  robots: ['Four bodies. One brain.', 'A trolley arm first, then three more.'],
-  software: ['One brain for every robot.', 'Teach a job by showing it. Run it on any robot.'],
-  jobs: ['The jobs we are building them for.', 'Machine tending, pick and place, inspection and more.'],
-  roadmap: ['From the shop floor to beyond Earth.', 'Build for space before we build in space.'],
-  about: ['Make India build faster.', 'nA labs, OrderShed and Decibyl are NAutomation Labs.'],
-  contact: ['Talk to us', 'Parts made, or a job automated.'],
+  home: ['NAutomation Labs Private Limited', 'The company behind OrderShed.'],
   privacy: ['Privacy notice', 'nautomationlabs.com'],
   '404': ['Not found', 'nautomationlabs.com'],
 };
@@ -37,7 +31,7 @@ for (const [slug, [title, sub]] of Object.entries(pages)) {
             { type: 'div', props: { style: { fontSize: title.length > 40 ? 64 : 88, lineHeight: 1.05, letterSpacing: -1 }, children: title } },
             { type: 'div', props: { style: { fontSize: 32, color: '#5A5955', lineHeight: 1.3 }, children: sub } },
           ] } },
-          { type: 'div', props: { style: { display: 'flex', gap: 28, fontSize: 22, color: '#5A5955' }, children: ['Every action logged', 'Approvals before consequences', 'Data stays yours'].map((t) => ({ type: 'div', props: { children: '● ' + t } })) } },
+          { type: 'div', props: { style: { display: 'flex', gap: 28, fontSize: 22, color: '#5A5955' }, children: 'ordershed.com' } },
         ],
       },
     },

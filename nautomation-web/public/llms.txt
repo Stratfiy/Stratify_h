@@ -1,11 +1,7 @@
-# NAutomation Labs
-> nA labs, the robotics arm of NAutomation Labs, builds robots that Indian machine shops can teach themselves. OrderShed is the parts arm and Decibyl is the AI-agents arm.
+# NAutomation Labs Private Limited
+> The company behind OrderShed, which supplies custom and catalogue parts to businesses.
 
-- Robots: https://nautomationlabs.com/robots
-- Software: https://nautomationlabs.com/software
-- Jobs the robots are built for: https://nautomationlabs.com/jobs
-- Roadmap and vision: https://nautomationlabs.com/roadmap
-- About: https://nautomationlabs.com/about
-- Contact: https://nautomationlabs.com/contact · office@nautomationlabs.com
-
-The robots are in development. Robot images on the site are concept renders.
+- OrderShed: https://www.ordershed.com/
+- Sell on OrderShed: https://www.ordershed.com/sell/
+- Careers: https://www.ordershed.com/careers/
+- Contact: office@nautomationlabs.com
